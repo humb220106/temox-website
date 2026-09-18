@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #0b2545;
+  --color-navy-deep: #071a33;
+  --color-navy-light: #14396b;
+  --color-cyan: #1e88e5;
+  --color-cyan-deep: #146fbf;
+  --color-amber: #f0a202;
+  --color-amber-deep: #cf8a00;
+  --color-paper: #f6f8fb;
+  --color-paper-dim: #eaeff5;
+  --color-ink: #16202e;
+  --color-ink-soft: #4c5a6e;
+  --color-line: #d8dfe8;
+  --color-line-dark: rgba(255, 255, 255, 0.14);
+}
+
+@theme inline {
+  --color-navy: var(--color-navy);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-navy-light: var(--color-navy-light);
+  --color-cyan: var(--color-cyan);
+  --color-cyan-deep: var(--color-cyan-deep);
+  --color-amber: var(--color-amber);
+  --color-amber-deep: var(--color-amber-deep);
+  --color-paper: var(--color-paper);
+  --color-paper-dim: var(--color-paper-dim);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-line: var(--color-line);
+  --font-display: var(--font-space-grotesk);
+  --font-body: var(--font-plex-sans);
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Blueprint grid texture — used sparingly behind hero + dark sections */
+.bp-grid {
+  background-image:
+    linear-gradient(var(--color-line-dark) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line-dark) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bp-grid-light {
+  background-image:
+    linear-gradient(rgba(11, 37, 69, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 37, 69, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 2px;
+}
