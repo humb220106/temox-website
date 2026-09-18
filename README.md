@@ -34,22 +34,6 @@ and then self-hosted.
 - `data/` — editable content: `services.ts`, `projects.ts`,
   `testimonials.ts`, `site.ts` (company name, address, phone, stats)
 
-## Before this goes live
-
-- **Photography.** Every image slot currently renders as a labelled
-  placeholder (`FieldFrame` component) styled to match the brand, instead
-  of stock photography — swap these for real project/site photos. Search
-  for `FieldFrame` and `<FieldFrame` to find every spot.
-- **Contact form.** `components/ContactForm.tsx` currently just shows a
-  success state on submit with no backend — wire it up to an API route,
-  email service, or form provider before launch.
-- **Testimonials.** The quotes in `data/testimonials.ts` are placeholder
-  copy — replace with real client quotes when available.
-- **Map embed.** `data/site.ts` uses a no-API-key Google Maps embed URl
-  keyed to "Dakwo District, Abuja" — swap in the exact address/place for a
-  precise pin.
-- **Social links** in `data/site.ts` currently point to `#` — add real
-  profile URLs.
 
 ## Design system
 
