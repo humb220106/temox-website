@@ -1,6 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 import Container from "./Container";
-import Logo from "./Logo";
 import { services } from "@/data/services";
 import { site } from "@/data/site";
 import { MailIcon, PhoneIcon, PinIcon } from "./Icons";
@@ -10,14 +10,14 @@ export default function Footer() {
     <footer className="bg-navy-deep text-white/75">
       <Container className="grid gap-10 py-16 md:grid-cols-[1.3fr_1fr_1fr_1.1fr]">
         <div>
-          <Link href="/" className="flex items-center gap-2.5">
-            <Logo className="h-9 w-9" />
-            <span className="font-display text-[15px] font-bold leading-tight text-white">
-              TEMOX
-              <span className="block text-[10px] font-medium tracking-[0.04em] text-white/60">
-                SERVICES LIMITED
-              </span>
-            </span>
+          <Link href="/" className="inline-block">
+            <Image
+              src="/logo.png"
+              alt="Temox Services Limited"
+              width={399}
+              height={124}
+              className="h-9 w-auto"
+            />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">
             {site.tagline}

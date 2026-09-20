@@ -23,6 +23,10 @@ export const metadata: Metadata = {
   },
   description:
     "Temox Services Limited is an Abuja-based multi-disciplinary engineering and services company covering electrical installation, solar & inverters, ELV & security systems, hotel automation, fabrication, logistics and real estate.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/logo-mark.png",
+  },
 };
 
 export default function RootLayout({

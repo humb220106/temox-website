@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import Container from "./Container";
 import Button from "./Button";
-import Logo from "./Logo";
 import { services } from "@/data/services";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
@@ -22,14 +22,15 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
       <Container className="flex h-[72px] items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5" onClick={() => setMobileOpen(false)}>
-          <Logo className="h-9 w-9" />
-          <span className="font-display text-[15px] font-bold leading-tight text-navy">
-            TEMOX
-            <span className="block text-[10px] font-medium tracking-[0.04em] text-ink-soft">
-              SERVICES LIMITED
-            </span>
-          </span>
+        <Link href="/" className="flex items-center" onClick={() => setMobileOpen(false)}>
+          <Image
+            src="/logo.png"
+            alt="Temox Services Limited"
+            width={399}
+            height={124}
+            priority
+            className="h-9 w-auto md:h-10"
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
